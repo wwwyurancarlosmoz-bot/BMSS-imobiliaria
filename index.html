@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="BMSS Imobiliária Moçambique. Descubra imóveis à venda e para arrendamento em localizações seleccionadas.">
+  <title>BMSS Imobiliária | Moçambique</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="BMSS Imobiliária, início">
+        <img src="assets/emblem.png" alt="">
+        <span><strong>BMSS</strong><small>IMOBILIÁRIA</small></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span>☰</span></button>
+      <nav id="navigation" aria-label="Navegação principal">
+        <a class="active" href="#inicio">Início</a>
+        <a href="#venda">Venda</a>
+        <a href="#arrendamento">Arrendamento</a>
+        <a href="#sobre">Sobre nós</a>
+      </nav>
+      <a class="header-contact" href="#contacto">Contactar <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-image" role="img" aria-label="Residência contemporânea com jardim"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><i></i> IMOBILIÁRIA EM MOÇAMBIQUE</div>
+          <h1>Imóveis de<br><em>excepção.</em></h1>
+          <p>Uma selecção de propriedades para quem procura viver e investir com distinção.</p>
+          <a class="gold-button" href="#imoveis">Explorar imóveis <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <form class="property-search" id="property-search">
+        <label>Localização <select name="location"><option value="">Todas as localizações</option></select></label>
+        <label>Serviço <select name="type"><option value="">Venda e arrendamento</option><option value="Venda">Venda</option><option value="Arrendamento">Arrendamento</option></select></label>
+        <button type="submit">Pesquisar <span aria-hidden="true">⌕</span></button>
+      </form>
+    </section>
+    <section class="service-strip" aria-label="Serviços imobiliários">
+      <a href="#venda"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M5 10v11h14V10M10 21v-7h4v7"/></svg></span><span><b>Venda de imóveis</b><small>Encontre a sua próxima propriedade</small></span><strong>↗</strong></a>
+      <a href="#arrendamento"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="5"/><path d="m12 12 9 9m-5-5 3-3m-1 5 3-3"/></svg></span><span><b>Arrendamento</b><small>Descubra espaços para viver</small></span><strong>↗</strong></a>
+      <a href="#contacto"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 13v-2a9 9 0 0 1 18 0v5a5 5 0 0 1-5 5h-3M3 11h4v7H3zm18 0h-4v7h4z"/></svg></span><span><b>Atendimento directo</b><small>Fale com a nossa equipa</small></span><strong>↗</strong></a>
+    </section>
+    <div class="catalog" id="imoveis">
+      <div class="filter-status" id="filter-status" hidden><span></span><button type="button">Limpar pesquisa ×</button></div>
+      <section class="listing-section" id="venda">
+        <div class="section-heading"><div><div class="eyebrow dark"><i></i> PORTFÓLIO IMOBILIÁRIO</div><h2>Imóveis à venda</h2></div><span class="count">02 imóveis</span></div>
+        <div class="card-row" id="sale-cards"></div>
+      </section>
+      <section class="listing-section" id="arrendamento">
+        <div class="section-heading"><div><div class="eyebrow dark"><i></i> PORTFÓLIO IMOBILIÁRIO</div><h2>Para arrendamento</h2></div></div>
+        <div class="rental-carousel">
+          <div class="card-row rental-row" id="rent-cards"></div>
+          <div class="row-controls"><button id="prev" aria-label="Imóveis anteriores">←</button><button id="next" aria-label="Próximos imóveis">→</button></div>
+        </div>
+      </section>
+    </div>
+    <section class="about" id="sobre">
+      <div class="about-mark">BMSS <span> / </span> MOÇAMBIQUE</div>
+      <div><div class="eyebrow"><i></i> SOBRE NÓS</div><h2>O seu próximo imóvel<br>começa aqui.</h2><p>A BMSS Imobiliária apresenta propriedades residenciais e comerciais em Moçambique. Fale connosco para conhecer os imóveis e combinar uma visita.</p></div>
+    </section>
+    <section class="contact" id="contacto">
+      <div><div class="eyebrow dark"><i></i> CONTACTO</div><h2>Vamos conversar?</h2><p>Solicite informações ou marque uma visita com a nossa equipa.</p></div>
+      <div class="contact-details">
+        <div class="contact-actions"><a class="gold-button" href="tel:+258848785552">Ligar · +258 84 878 5552 <span>↗</span></a><a class="contact-whatsapp" href="https://wa.me/258848402836" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div>
+        <a href="mailto:bmssimobiliaria@gmail.com">bmssimobiliaria@gmail.com</a>
+        <span>Maputo, Maputo, Moçambique, 1119</span>
+        <a href="https://bmssimobiliaria.com" target="_blank" rel="noopener noreferrer">bmssimobiliaria.com ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer><a href="#inicio">BMSS <span>IMOBILIÁRIA</span></a><small>Maputo, Moçambique · <a href="mailto:bmssimobiliaria@gmail.com">bmssimobiliaria@gmail.com</a></small><a href="#inicio">Voltar ao topo ↑</a></footer>
+  <a class="whatsapp-float" href="https://wa.me/258848402836" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.4-4.7A8.5 8.5 0 1 1 20.5 11.7Z"/><path d="M8.4 7.5c.4-.3 1-.3 1.3.3l.9 1.8c.2.4.1.7-.3 1.1l-.5.5c.6 1.3 1.6 2.3 3 2.9l.7-.8c.3-.3.7-.4 1.1-.2l1.8.9c.5.3.6.8.3 1.3-.5 1-1.4 1.5-2.5 1.3-3.5-.6-6.8-3.7-7.4-7.1-.2-.8.5-1.6 1.6-2Z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+  <dialog id="details">
+    <div class="dialog-top"><span>Detalhes do imóvel</span><button id="close" aria-label="Fechar">×</button></div>
+    <div id="detail-content"></div>
+  </dialog>
+</body>
+</html>
